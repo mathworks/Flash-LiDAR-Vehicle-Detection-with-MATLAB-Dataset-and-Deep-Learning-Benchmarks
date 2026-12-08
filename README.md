@@ -72,7 +72,7 @@ Note that to run and train the deep learning models it is recommended to use a c
 - MATLAB®
 - Deep Learning Toolbox™
 - Computer Vision Toolbox™
-- Lidar Toolbox™
+- Point Cloud Toolbox™
 - Automated Visual Inspection Library™
 - Parallel Computing Toolbox™ (Recommended)
 
